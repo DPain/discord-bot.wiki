@@ -5,6 +5,4 @@ First, you want to get yourself a web server. A Raspberry Pi 3 Model B can be ni
 ### Software
 * Java 8 - You can easily download Java 8 on windows. Openjdk 8 is fine on Linux as well.
 * Tmux (if you're on Linux.) - Lets you easily run the script via SSH connection and just keep the SSH session going.
-* DiscordBot (this software. Duh?) - Since I don't really have a team I just push unstable builds as well. Its best to get the released builds over here
-***
-.
+* DiscordBot (this software. Duh?) - Since I don't really have a team I just push unstable builds as well. Its best to get the released builds over [here](https://github.com/DPain/DiscordBot/releases).
