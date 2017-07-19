@@ -7,3 +7,10 @@ First, you want to get yourself a web server. A Raspberry Pi 3 Model B can be ni
 * Tmux (if you're on Linux.) - Lets you easily run the script via SSH connection and just keep the SSH session going.
 * DPain/DiscordBot (this software. Duh?) - Since I don't really have a team I just push unstable builds as well. Its best to get the released builds over [here](https://github.com/DPain/DiscordBot/releases).
 * Other dependency libraries can be downloaded with a Maven setup.
+
+***
+## Steps (In Eclipse)
+1. Extract DiscordBot zip file.
+2. Import - Maven Project - Select downloaded pom.xml file and create project. (This should download all the dependencies for the project.)
+3. Check that the Java version for compiling is JavaSE 1.8. If not, change it.
+4. WIP
