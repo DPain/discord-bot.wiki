@@ -9,7 +9,12 @@ First, you want to get yourself a web server. A Raspberry Pi 3 Model B can be ni
 * Other dependency libraries can be downloaded with a Maven setup.
 
 ***
-## Steps (In Eclipse)
+## 
+
+## Steps
+
+### Create Bot Application in Discord Developer page.
+1. Navigate to `https://discordapp.com/developers/applications`
 1. Extract DiscordBot zip file.
 2. Import - Maven Project - Select downloaded pom.xml file and create project. (This should download all the dependencies for the project.)
 3. Check that the Java version for compiling is JavaSE 1.8. If not, change it.
