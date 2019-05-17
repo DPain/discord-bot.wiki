@@ -23,8 +23,13 @@ First, you want to get yourself a web server. A Raspberry Pi 3 Model B can be ni
 4. Click "Click to Reveal Token" and copy the bot token. We will paste this into the bot.properties file later.
    [[https://github.com/DPain/discord-bot/blob/master/wiki/bot_setting_1.png|alt=Setting the bot.]]
 5. If you want a private bot, uncheck Public Bot. If not, just leave it.
-   
+6. Navigate to OAuth2 and tick the "bot" checkbox and enter the link that gets regenerated. This link will be the invite link for your bot.
+   [[https://github.com/DPain/discord-bot/blob/master/wiki/bot_setting_2.png|alt=Setting the bot.]]
+7. Choose the server you want to add, then click "Authorize".
+   [[https://github.com/DPain/discord-bot/blob/master/wiki/invite_bot.png|alt=Invite the bot.]]
 
+### Setup the Bot program and run it.
+1. Go to `https://github.com/DPain/discord-bot/releases` and download the latest release (v0.5.1 at the time of writing) of the bot.
 ### Setting up Eclipse Workspace.
 1. Extract DiscordBot zip file.
 2. Import - Maven Project - Select downloaded pom.xml file and create project. (This should download all the dependencies for the project.)
