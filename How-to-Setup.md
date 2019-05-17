@@ -36,7 +36,7 @@ First, you want to get yourself a web server. A Raspberry Pi 3 Model B can be ni
    [[https://github.com/DPain/discord-bot/blob/master/wiki/init_workspace.png|alt=The initial workspace.]]
 4. Open the `bot.properties` file and paste the bot token, that was in the Discord Developer page, which we copied back in __Create Bot Application in Discord Developer page, Step #4__. This is the only required setting to run the bot. The rest can be filled out later on.
 5. Re-run the command: `java -jar DiscordBot.jar` to run the bot with the new settings.
-### Setting up Eclipse Workspace.
+## Setting up Eclipse Workspace.
 1. Extract DiscordBot zip file.
 2. Import - Maven Project - Select downloaded pom.xml file and create project. (This should download all the dependencies for the project.)
 3. Check that the Java version for compiling is JavaSE 1.8. If not, change it.
