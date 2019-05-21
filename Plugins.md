@@ -11,7 +11,7 @@ _Partially implemented or planned to implement_, **Outdated**
 * GamerolePlugin
 * ModeratorPlugin
 * OwnerPlugin
-* _ProfanityGuarPlugin_
+* _ProfanityGuardPlugin_
 * SchedulerPlugin
 * WeatherPlugin
 * **WikipediaPlugin**
